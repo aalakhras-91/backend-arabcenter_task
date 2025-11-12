@@ -8,7 +8,7 @@ app.use(cors());
 
 app.use(express.json());
 
-// إعداد مفتاح سري ثابت (للتجربة فقط)
+
 const SECRET_KEY = crypto.randomBytes(32);
 
 // دالة التشفير
@@ -31,6 +31,7 @@ app.post('/api/encrypt', (req, res) => {
   const result = encryptText(text);
   res.json(result);
 });
+//test
 
 const PORT = process.env.PORT || 4000 ;
 app.listen(PORT, () => {
